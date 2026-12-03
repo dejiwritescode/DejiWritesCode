@@ -1,4 +1,4 @@
-### Hi there 👋, I am Emmanuel Balogun
+### Hi there 👋, I am Deji
 
 #### I'm a data analysis enthusiast with a career in the construction industry, I have a unique approach to problem-solving and a passion for data analysis.
 
